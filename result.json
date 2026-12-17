@@ -1,0 +1,29 @@
+{
+    "trips_type": {
+        "Truck": 9,
+        "Van": 8,
+        "Sedan": 8
+    },
+    "best_driver": {
+        "name": "Burt",
+        "distance": 610.0
+    },
+    "avg_fuel_spend": {
+        "Truck": 18.01,
+        "Van": 11.99,
+        "Sedan": 9.58
+    },
+    "best_vehicle": {
+        "vehicle_plate": "TRK-4401",
+        "total_cargo": 25000.0
+    },
+    "uniq_vehicle": [
+        "TRK-8812",
+        "VAN-1190",
+        "SED-5501",
+        "TRK-4401",
+        "VAN-2234",
+        "SED-7782"
+    ],
+    "number_of_uniq_vehicle": 6
+}
